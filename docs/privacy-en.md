@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **App:** Pettotec
-**Document version:** 1.0
+**Document version:** 1.1
 **Date:** September 6, 2026
 
 ---
@@ -68,7 +68,7 @@ The App may request the following system permissions:
 
 - **Local notifications** — reminders are scheduled on your device, without internet and without sending data to the developer; enabled in the App's Settings, with the system permission requested when you choose to turn them on;
 - **Exact reminders (Android)** — so feeding, medication, and event reminders arrive at the scheduled time; configured in the system «Alarms & reminders» section. Without this permission, reminders may be delayed;
-- **File access** — to create, import, and restore backups;
+- **Backup export and import** — via the system share sheet and file picker; the App does not request broad storage access;
 - **Photo selection** — via the system image picker (the App does not access your entire gallery without your selection).
 
 You can revoke permissions in device settings. Some App features may then work in a limited way.
