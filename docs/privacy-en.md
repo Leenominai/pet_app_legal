@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **App:** Pettotec
-**Document version:** 1.1
+**Document version:** 1.0
 **Date:** September 6, 2026
 
 ---
