@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+{%- assign ru = page.lang == "ru" -%}
+{%- if ru -%}{%- assign brand = "Петтотека" -%}{%- else -%}{%- assign brand = "Pettotec" -%}{%- endif -%}
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} — {{ brand }}</title>
+<link rel="canonical" href="https://leenominai.github.io/pet_app_legal{{ page.url }}">
+<link rel="alternate" hreflang="{{ page.other_lang }}" href="https://leenominai.github.io/pet_app_legal/{{ page.other }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/icon-192.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ page.title }} — {{ brand }}">
+<meta property="og:url" content="https://leenominai.github.io/pet_app_legal{{ page.url }}">
+<meta property="og:image" content="https://leenominai.github.io/pet_app_legal/assets/og-{{ page.lang }}.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body class="doc-page">
+<div class="wrap">
+  <header class="top doc-top">
+    <a class="doc-brand" href="{{ '/' | relative_url }}{{ page.home }}">
+      <img src="{{ '/assets/icon-192.png' | relative_url }}" alt="" width="32" height="32">{{ brand }}</a>
+    <a class="lang-link" href="{{ '/' | relative_url }}{{ page.other }}" hreflang="{{ page.other_lang }}" lang="{{ page.other_lang }}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>{{ page.other_label }}</a>
+  </header>
+</div>
+
+<main class="wrap">
+  <article class="doc">
+{{ content }}
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <nav aria-label="{% if ru %}Документы{% else %}Documents{% endif %}">
+      <a href="{{ '/' | relative_url }}{{ page.home }}">{% if ru %}Главная{% else %}Home{% endif %}</a>
+      {%- if ru %}
+      <a href="{{ '/privacy' | relative_url }}">Политика конфиденциальности</a>
+      <a href="{{ '/terms' | relative_url }}">Пользовательское соглашение</a>
+      {%- else %}
+      <a href="{{ '/privacy-en' | relative_url }}">Privacy Policy</a>
+      <a href="{{ '/terms-en' | relative_url }}">Terms of Use</a>
+      {%- endif %}
+    </nav>
+    <div><a href="mailto:pettotec@yandex.ru">pettotec@yandex.ru</a> · © 2026 {{ brand }}</div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Line endings: LF in the repository and in the working copy on every OS
+# (as in the app repository).
+* text=auto eol=lf
+
+*.png binary
+*.svg text

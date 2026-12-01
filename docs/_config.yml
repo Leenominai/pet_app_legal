@@ -1,0 +1,21 @@
+# GitHub Pages settings for leenominai.github.io/pet_app_legal.
+# The main pages (index.html, ru/index.html) are plain HTML and pass through
+# as they are. The documents (*.md) have no front matter on purpose: they are
+# byte copies of assets/legal in the pet_app repo (legal_config_test), so the
+# layout and the language of each one are set here.
+title: Pettotec
+description: Pet care app — medical record, feeding and medication reminders. Offline, free, no account.
+lang: en
+markdown: kramdown
+exclude:
+  - README.md
+
+defaults:
+  - scope: { path: "privacy.md" }
+    values: { layout: document, lang: ru, home: "ru/", other: "privacy-en", other_label: "English", other_lang: en }
+  - scope: { path: "terms.md" }
+    values: { layout: document, lang: ru, home: "ru/", other: "terms-en", other_label: "English", other_lang: en }
+  - scope: { path: "privacy-en.md" }
+    values: { layout: document, lang: en, home: "", other: "privacy", other_label: "Русский", other_lang: ru }
+  - scope: { path: "terms-en.md" }
+    values: { layout: document, lang: en, home: "", other: "terms", other_label: "Русский", other_lang: ru }
