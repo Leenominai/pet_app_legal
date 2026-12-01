@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-{%- assign ru = page.lang == "ru" -%}
-{%- if ru -%}{%- assign brand = "Петтотека" -%}{%- else -%}{%- assign brand = "Pettotec" -%}{%- endif -%}
+{%- comment -%} Liquid cannot assign a comparison, so each branch tests page.lang itself. {%- endcomment -%}
+{%- if page.lang == "ru" -%}{%- assign brand = "Петтотека" -%}{%- else -%}{%- assign brand = "Pettotec" -%}{%- endif -%}
 <html lang="{{ page.lang }}">
 <head>
 <meta charset="utf-8">
@@ -37,9 +37,9 @@
 
 <footer>
   <div class="wrap foot">
-    <nav aria-label="{% if ru %}Документы{% else %}Documents{% endif %}">
-      <a href="{{ '/' | relative_url }}{{ page.home }}">{% if ru %}Главная{% else %}Home{% endif %}</a>
-      {%- if ru %}
+    <nav aria-label="{% if page.lang == "ru" %}Документы{% else %}Documents{% endif %}">
+      <a href="{{ '/' | relative_url }}{{ page.home }}">{% if page.lang == "ru" %}Главная{% else %}Home{% endif %}</a>
+      {%- if page.lang == "ru" %}
       <a href="{{ '/privacy' | relative_url }}">Политика конфиденциальности</a>
       <a href="{{ '/terms' | relative_url }}">Пользовательское соглашение</a>
       {%- else %}
