@@ -1,8 +1,8 @@
 # Terms of Use
 
-**App:** Pettotec
-**Document version:** 1.0
-**Date:** September 6, 2026
+**App:** Pettotec  
+**Document version:** 1.1  
+**Date:** December 4, 2026
 
 ---
 
@@ -10,8 +10,7 @@
 
 These Terms of Use (the "Terms") govern your use of the mobile app "Pettotec" (the "App").
 
-**Developer:** Aleksandr Aleksandrovich Rassykhaev
-**Location:** Russia, Saint Petersburg
+**Developer:** Aleksandr Aleksandrovich Rassykhaev  
 **Contact:** pettotec@yandex.ru
 
 By installing, opening, or using the App, you agree to these Terms. If you do not agree, do not use the App.
@@ -110,9 +109,9 @@ The developer may update these Terms. The current version is published in the Ap
 
 ## 11. Governing law
 
-These Terms are governed by the laws of the Russian Federation.
+These Terms are governed by the laws of the country where you habitually reside.
 
-Disputes are resolved in accordance with applicable law of the Russian Federation.
+Mandatory consumer protection rules of that country apply in any case. Disputes are resolved in accordance with applicable law.
 
 ---
 

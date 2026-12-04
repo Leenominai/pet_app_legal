@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**App:** Pettotec
-**Document version:** 1.0
-**Date:** September 6, 2026
+**App:** Pettotec  
+**Document version:** 1.1  
+**Date:** December 4, 2026
 
 ---
 
@@ -10,8 +10,7 @@
 
 This Privacy Policy describes what data the mobile app "Pettotec" (the "App") uses, where it is stored, and how the developer handles it.
 
-**Developer:** Aleksandr Aleksandrovich Rassykhaev
-**Location:** Russia, Saint Petersburg
+**Developer:** Aleksandr Aleksandrovich Rassykhaev  
 **Contact:** pettotec@yandex.ru
 
 The App works offline-first: your data stays on your device. The developer does not receive, collect, or process your data on any server.
@@ -42,7 +41,8 @@ Data is stored locally:
 
 - in an on-device database;
 - in the App's folder (photos, documents, backups);
-- in local device preferences (SharedPreferences).
+- in local device preferences (SharedPreferences);
+- in a technical log on your device (see section 7).
 
 The developer has no access to this data and cannot view, change, or delete it remotely.
 
@@ -56,6 +56,7 @@ Data may leave your device **only when you choose to**, for example if you:
 
 - send an email via the built-in feedback form (only what you write is included);
 - export or share a ZIP backup archive;
+- share the technical log (see section 7);
 - open an external link in a browser or another app.
 
 You are responsible for data you choose to share.
@@ -81,7 +82,18 @@ The App does **not** use analytics, advertising SDKs, or user behavior tracking.
 
 ---
 
-## 7. Backup
+## 7. Technical log
+
+To help track down failures (for example, when reminders stop arriving), the App keeps a technical log on your device: app starts, reminder scheduling, background checks, errors, backup results, the App and operating system versions, and the device model.
+
+- The log does **not** record pet names, medication or food names, notes, medical data, contacts, file names, or file paths.
+- The log is stored **only on your device**: for no more than 7 days and about 512 KB; older entries are removed automatically. It is not included in backups.
+- The log is **never sent automatically**. It leaves your device only if you tap «Share log» yourself and choose where to send it.
+- The log is on by default. You can turn it off and clear it in the App's Settings.
+
+---
+
+## 8. Backup
 
 The backup feature creates a ZIP archive with the database, photos, and documents. The archive is saved wherever you choose or share it.
 
@@ -89,9 +101,9 @@ You are solely responsible for keeping backups safe and for who you share them w
 
 ---
 
-## 8. Deleting data
+## 9. Deleting data
 
-To delete all App data:
+To delete all App data, including the technical log:
 
 - uninstall the App from your device, or
 - clear the App's data in your operating system settings.
@@ -100,19 +112,19 @@ Data removed from your device cannot be recovered by the developer.
 
 ---
 
-## 9. Children
+## 10. Children
 
 The App is intended for adults caring for pets. It is not designed for unsupervised use by children.
 
 ---
 
-## 10. Changes to this Policy
+## 11. Changes to this Policy
 
 The developer may update this Policy. The current version is available in the App's Settings. Material changes will be reflected in the date at the top of this document.
 
 ---
 
-## 11. Contact
+## 12. Contact
 
 For privacy-related questions:
 
