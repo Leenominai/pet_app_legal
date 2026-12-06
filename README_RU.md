@@ -6,7 +6,7 @@
 
 **Бесплатное оффлайн-приложение для ухода за питомцем.** Медкарта, напоминания о кормлении и лекарствах, календарь и самочувствие — всё на вашем телефоне. Без аккаунта и рекламы.
 
-**[Сайт](https://leenominai.github.io/pet_app_legal/ru/)** · **[Скачать в RuStore](https://www.rustore.ru/catalog/app/com.pettotec.app)** · [English](README.md)
+**[Сайт](https://pettotec.com/ru/)** · **[Скачать в RuStore](https://www.rustore.ru/catalog/app/com.pettotec.app)** · [English](README.md)
 
 </div>
 
@@ -14,8 +14,8 @@
 
 | Документ | Русский | English |
 |----------|---------|---------|
-| Политика конфиденциальности | [privacy](https://leenominai.github.io/pet_app_legal/privacy) | [privacy-en](https://leenominai.github.io/pet_app_legal/privacy-en) |
-| Пользовательское соглашение | [terms](https://leenominai.github.io/pet_app_legal/terms) | [terms-en](https://leenominai.github.io/pet_app_legal/terms-en) |
+| Политика конфиденциальности | [privacy](https://pettotec.com/privacy) | [privacy-en](https://pettotec.com/privacy-en) |
+| Пользовательское соглашение | [terms](https://pettotec.com/terms) | [terms-en](https://pettotec.com/terms-en) |
 
 Те же тексты встроены в приложение (Настройки → О приложении).
 
@@ -25,4 +25,4 @@
 
 ## Контакт
 
-[pettotec@yandex.ru](mailto:pettotec@yandex.ru)
+[support@pettotec.com](mailto:support@pettotec.com)

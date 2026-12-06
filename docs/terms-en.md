@@ -1,8 +1,8 @@
 # Terms of Use
 
 **App:** Pettotec  
-**Document version:** 1.1  
-**Date:** December 4, 2026
+**Document version:** 1.2  
+**Date:** December 6, 2026
 
 ---
 
@@ -10,8 +10,8 @@
 
 These Terms of Use (the "Terms") govern your use of the mobile app "Pettotec" (the "App").
 
-**Developer:** Aleksandr Aleksandrovich Rassykhaev  
-**Contact:** pettotec@yandex.ru
+**Developer:** Aleksandr Rassykhaev  
+**Contact:** support@pettotec.com
 
 By installing, opening, or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
@@ -119,4 +119,4 @@ Mandatory consumer protection rules of that country apply in any case. Disputes 
 
 For questions about these Terms:
 
-**Email:** pettotec@yandex.ru
+**Email:** support@pettotec.com

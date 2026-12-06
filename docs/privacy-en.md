@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **App:** Pettotec  
-**Document version:** 1.1  
-**Date:** December 4, 2026
+**Document version:** 1.2  
+**Date:** December 6, 2026
 
 ---
 
@@ -10,8 +10,8 @@
 
 This Privacy Policy describes what data the mobile app "Pettotec" (the "App") uses, where it is stored, and how the developer handles it.
 
-**Developer:** Aleksandr Aleksandrovich Rassykhaev  
-**Contact:** pettotec@yandex.ru
+**Developer:** Aleksandr Rassykhaev  
+**Contact:** support@pettotec.com
 
 The App works offline-first: your data stays on your device. The developer does not receive, collect, or process your data on any server.
 
@@ -128,4 +128,4 @@ The developer may update this Policy. The current version is available in the Ap
 
 For privacy-related questions:
 
-**Email:** pettotec@yandex.ru
+**Email:** support@pettotec.com

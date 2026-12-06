@@ -6,7 +6,7 @@
 
 **A free, offline pet care app.** Medical record, feeding and medication reminders, calendar and wellbeing — all on your phone. No account, no ads.
 
-**[Website](https://leenominai.github.io/pet_app_legal/)** · **[Get it on RuStore](https://www.rustore.ru/catalog/app/com.pettotec.app)** · [Русский](README_RU.md)
+**[Website](https://pettotec.com/)** · **[Get it on RuStore](https://www.rustore.ru/catalog/app/com.pettotec.app)** · [Русский](README_RU.md)
 
 </div>
 
@@ -14,8 +14,8 @@
 
 | Document | English | Русский |
 |----------|---------|---------|
-| Privacy Policy | [privacy-en](https://leenominai.github.io/pet_app_legal/privacy-en) | [privacy](https://leenominai.github.io/pet_app_legal/privacy) |
-| Terms of Use | [terms-en](https://leenominai.github.io/pet_app_legal/terms-en) | [terms](https://leenominai.github.io/pet_app_legal/terms) |
+| Privacy Policy | [privacy-en](https://pettotec.com/privacy-en) | [privacy](https://pettotec.com/privacy) |
+| Terms of Use | [terms-en](https://pettotec.com/terms-en) | [terms](https://pettotec.com/terms) |
 
 The same texts are built into the app (Settings → About).
 
@@ -25,4 +25,4 @@ This repository holds the public website of Pettotec, served by GitHub Pages fro
 
 ## Contact
 
-[pettotec@yandex.ru](mailto:pettotec@yandex.ru)
+[support@pettotec.com](mailto:support@pettotec.com)
