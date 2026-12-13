@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **App:** Pettotec  
-**Document version:** 1.2  
-**Date:** December 6, 2026
+**Document version:** 1.3  
+**Date:** December 14, 2026
 
 ---
 
@@ -56,6 +56,7 @@ Data may leave your device **only when you choose to**, for example if you:
 
 - send an email via the built-in feedback form (only what you write is included);
 - export or share a ZIP backup archive;
+- share your pet's PDF medical card, open it in another app (see section 9), or share the weight chart;
 - share the technical log (see section 7);
 - open an external link in a browser or another app.
 
@@ -101,7 +102,19 @@ You are solely responsible for keeping backups safe and for who you share them w
 
 ---
 
-## 9. Deleting data
+## 9. PDF medical card
+
+The App can put your pet's medical card into a PDF file for you to show to a vet. The file is created on your device, without internet, and only when you ask for it.
+
+- **The file includes** your pet's details (including the profile photo and microchip number), allergies, medication, well-being, feeding, weight, vaccinations, visits and tests, and the names of clinics and vets from these records. Some sections cover only a recent period; the App shows what goes into the file before you share it.
+- **The file does not include** costs, phone numbers and email addresses from vet and clinic cards, or photos and documents from records. Text you wrote in the notes of your records may appear in the file.
+- The file is kept in the App's temporary folder and deleted when you close the sharing window or the next time the App starts. The copy made for sharing is deleted on one of the next starts.
+
+The App cannot delete copies you have sent or saved in another app. You decide who receives the file.
+
+---
+
+## 10. Deleting data
 
 To delete all App data, including the technical log:
 
@@ -112,19 +125,19 @@ Data removed from your device cannot be recovered by the developer.
 
 ---
 
-## 10. Children
+## 11. Children
 
 The App is intended for adults caring for pets. It is not designed for unsupervised use by children.
 
 ---
 
-## 11. Changes to this Policy
+## 12. Changes to this Policy
 
 The developer may update this Policy. The current version is available in the App's Settings. Material changes will be reflected in the date at the top of this document.
 
 ---
 
-## 12. Contact
+## 13. Contact
 
 For privacy-related questions:
 
