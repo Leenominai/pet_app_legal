@@ -94,14 +94,23 @@
 
     <div class="stage">
       <figure class="phone">
-        <img class="on" src="assets/screens/overview.png" alt="Pet overview screen of the app (in Russian)" width="1080" height="1920">
-        <img src="assets/screens/care.png" alt="Feeding and medication screen of the app (in Russian)" width="1080" height="1920" loading="lazy">
-        <img src="assets/screens/diary.png" alt="Diary screen of the app (in Russian)" width="1080" height="1920" loading="lazy">
+        <picture>
+          <source srcset="assets/screens/pets-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="on" src="assets/screens/pets-light.png" alt="Pet list screen with today's tasks (in Russian)" width="720" height="1418">
+        </picture>
+        <picture>
+          <source srcset="assets/screens/overview-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="assets/screens/overview-light.png" alt="Pet overview screen of the app (in Russian)" width="720" height="1418" loading="lazy">
+        </picture>
+        <picture>
+          <source srcset="assets/screens/medcard-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="assets/screens/medcard-light.png" alt="Medical record screen with vaccinations and weight (in Russian)" width="720" height="1418" loading="lazy">
+        </picture>
       </figure>
       <div class="tabs" role="tablist" aria-label="App screens">
-        <button type="button" role="tab" aria-selected="true">Overview</button>
-        <button type="button" role="tab" aria-selected="false">Care</button>
-        <button type="button" role="tab" aria-selected="false">Diary</button>
+        <button type="button" role="tab" aria-selected="true">Pets</button>
+        <button type="button" role="tab" aria-selected="false">Overview</button>
+        <button type="button" role="tab" aria-selected="false">Medical record</button>
       </div>
     </div>
   </div>

@@ -90,14 +90,23 @@
 
     <div class="stage">
       <figure class="phone">
-        <img class="on" src="../assets/screens/overview.png" alt="Экран «Обзор» питомца" width="1080" height="1920">
-        <img src="../assets/screens/care.png" alt="Экран кормления и лекарств" width="1080" height="1920" loading="lazy">
-        <img src="../assets/screens/diary.png" alt="Экран дневника" width="1080" height="1920" loading="lazy">
+        <picture>
+          <source srcset="../assets/screens/pets-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="on" src="../assets/screens/pets-light.png" alt="Список питомцев: дела на сегодня" width="720" height="1418">
+        </picture>
+        <picture>
+          <source srcset="../assets/screens/overview-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="../assets/screens/overview-light.png" alt="Экран «Обзор» питомца" width="720" height="1418" loading="lazy">
+        </picture>
+        <picture>
+          <source srcset="../assets/screens/medcard-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="../assets/screens/medcard-light.png" alt="Экран «Медкарта»: прививки и вес" width="720" height="1418" loading="lazy">
+        </picture>
       </figure>
       <div class="tabs" role="tablist" aria-label="Экраны приложения">
-        <button type="button" role="tab" aria-selected="true">Обзор</button>
-        <button type="button" role="tab" aria-selected="false">Уход</button>
-        <button type="button" role="tab" aria-selected="false">Дневник</button>
+        <button type="button" role="tab" aria-selected="true">Питомцы</button>
+        <button type="button" role="tab" aria-selected="false">Обзор</button>
+        <button type="button" role="tab" aria-selected="false">Медкарта</button>
       </div>
     </div>
   </div>
