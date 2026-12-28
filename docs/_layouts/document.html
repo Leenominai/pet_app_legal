@@ -6,28 +6,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }} — {{ brand }}</title>
-<link rel="canonical" href="https://pettotec.com{{ page.url }}">
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="https://pettotec.com{{ page.url | remove: ".html" }}">
+<link rel="alternate" hreflang="{{ page.lang }}" href="https://pettotec.com{{ page.url | remove: ".html" }}">
 <link rel="alternate" hreflang="{{ page.other_lang }}" href="https://pettotec.com/{{ page.other }}">
+<link rel="alternate" hreflang="x-default" href="https://pettotec.com{% if page.lang == "ru" %}/{{ page.other }}{% else %}{{ page.url | remove: ".html" }}{% endif %}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
 <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/icon-192.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ brand }}">
 <meta property="og:title" content="{{ page.title }} — {{ brand }}">
-<meta property="og:url" content="https://pettotec.com{{ page.url }}">
-<meta property="og:image" content="https://pettotec.com/assets/og-{{ page.lang }}.png">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="https://pettotec.com{{ page.url | remove: ".html" }}">
+<meta property="og:image" content="https://pettotec.com/assets/og-{{ page.lang }}.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{% if page.lang == "ru" %}ru_RU{% else %}en_US{% endif %}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=2">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=9">
 </head>
-<body class="doc-page">
-<div class="wrap">
-  <header class="top doc-top">
-    <a class="doc-brand" href="{{ '/' | relative_url }}{{ page.home }}">
-      <img src="{{ '/assets/icon-192.png' | relative_url }}" alt="" width="32" height="32">{{ brand }}</a>
-    <a class="lang-link" href="{{ '/' | relative_url }}{{ page.other }}" hreflang="{{ page.other_lang }}" lang="{{ page.other_lang }}">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>{{ page.other_label }}</a>
-  </header>
-</div>
+<body class="site" ontouchstart>
+<header class="top doc-top"><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}{{ page.home }}"><img src="{{ '/assets/icon-108.webp' | relative_url }}" alt="" width="36" height="36">{{ brand }}</a>
+  <a class="lang" href="{{ '/' | relative_url }}{{ page.other }}" hreflang="{{ page.other_lang }}" lang="{{ page.other_lang }}">{{ page.other_label }}</a>
+</div></header>
 
 <main class="wrap">
   <article class="doc">
@@ -35,20 +39,21 @@
   </article>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <nav aria-label="{% if page.lang == "ru" %}Документы{% else %}Documents{% endif %}">
-      <a href="{{ '/' | relative_url }}{{ page.home }}">{% if page.lang == "ru" %}Главная{% else %}Home{% endif %}</a>
-      {%- if page.lang == "ru" %}
-      <a href="{{ '/privacy' | relative_url }}">Политика конфиденциальности</a>
-      <a href="{{ '/terms' | relative_url }}">Пользовательское соглашение</a>
-      {%- else %}
-      <a href="{{ '/privacy-en' | relative_url }}">Privacy Policy</a>
-      <a href="{{ '/terms-en' | relative_url }}">Terms of Use</a>
-      {%- endif %}
-    </nav>
-    <div><a href="mailto:support@pettotec.com">support@pettotec.com</a> · © 2026 {{ brand }}</div>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap">
+  <nav aria-label="{% if page.lang == "ru" %}Документы{% else %}Documents{% endif %}">
+    <a href="{{ '/' | relative_url }}{{ page.home }}">{% if page.lang == "ru" %}Главная{% else %}Home{% endif %}</a>
+    {%- if page.lang == "ru" %}
+    <a href="{{ '/privacy' | relative_url }}">Политика конфиденциальности</a>
+    <a href="{{ '/terms' | relative_url }}">Пользовательское соглашение</a>
+    {%- else %}
+    <a href="{{ '/privacy-en' | relative_url }}">Privacy Policy</a>
+    <a href="{{ '/terms-en' | relative_url }}">Terms of Use</a>
+    {%- endif %}
+  </nav>
+  <nav aria-label="{% if page.lang == "ru" %}Связь{% else %}Contact{% endif %}">
+    <a href="mailto:support@pettotec.com">support@pettotec.com</a>
+    <a href="https://t.me/pettotec">Telegram</a>
+  </nav>
+</div></footer>
 </body>
 </html>

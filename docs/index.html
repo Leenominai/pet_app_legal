@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pettotec — pet care app</title>
-<meta name="description" content="Pettotec is a free offline pet care app: medical record, feeding and medication reminders, calendar and wellbeing. No account, no ads — data stays on your phone.">
+<meta name="description" content="Free Android app for pet care: medical records, vaccination dates, feeding and medication reminders, a PDF for your vet. Works offline, no account, no ads.">
 <link rel="canonical" href="https://pettotec.com/">
 <link rel="alternate" hreflang="en" href="https://pettotec.com/">
 <link rel="alternate" hreflang="ru" href="https://pettotec.com/ru/">
@@ -15,117 +15,163 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pettotec">
 <meta property="og:title" content="Pettotec — pet care app">
-<meta property="og:description" content="Medical record, feeding and medication reminders for your pets — all on your phone. Free, no account, no ads.">
+<meta property="og:description" content="Medical records, feeding and reminders for all your pets. Free, no account, no ads.">
 <meta property="og:url" content="https://pettotec.com/">
-<meta property="og:image" content="https://pettotec.com/assets/og-en.png">
+<meta property="og:image" content="https://pettotec.com/assets/og-en.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Pettotec: app icon, description and an app screen">
+<meta property="og:image:alt" content="Pettotec: All your pet care, right on your phone">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="assets/site.css?v=3">
-<script src="assets/site.js?v=2" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=9">
+<script src="assets/site.js?v=3" defer></script>
+<!-- For search engines. No rating here until there is a real one to show. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Pettotec",
+      "alternateName": "Петтотека",
+      "url": "https://pettotec.com/"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Pettotec",
+      "alternateName": "Петтотека",
+      "description": "Free Android app for pet care: medical records, vaccination dates, feeding and medication reminders, a PDF for your vet. Works offline, no account, no ads.",
+      "url": "https://pettotec.com/",
+      "installUrl": "https://www.rustore.ru/catalog/app/com.pettotec.app",
+      "sameAs": [
+        "https://www.rustore.ru/catalog/app/com.pettotec.app",
+        "https://t.me/pettotec"
+      ],
+      "image": "https://pettotec.com/assets/icon-192.png",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 7.0 or later",
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+</script>
 </head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <a class="lang-link" href="ru/" hreflang="ru" lang="ru">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Русский</a>
-  </header>
-  <div class="lang-hint" role="note" lang="ru" hidden>
-    <a href="ru/" hreflang="ru">Эта страница есть на русском →</a>
-    <button type="button" aria-label="Скрыть">×</button>
-  </div>
-</div>
-
+<body class="site" ontouchstart>
+<div class="hint" lang="ru" hidden><div class="wrap">
+  <a href="ru/" hreflang="ru">Эта страница есть на русском →</a>
+  <button type="button" aria-label="Скрыть">×</button>
+</div></div>
+<script>
+  // Runs right here, before the page is drawn, so that nothing jumps. The choice stays in this browser only.
+  (() => {
+    const hint = document.querySelector('.hint'), key = 'pettotec-lang-hint';
+    let off = false;
+    try { off = localStorage.getItem(key) === 'off'; } catch { /* storage blocked: show it */ }
+    hint.hidden = off || !(navigator.languages || [navigator.language]).some((l) => /^ru\b/i.test(l || ''));
+    hint.querySelector('button').addEventListener('click', () => {
+      hint.hidden = true;
+      try { localStorage.setItem(key, 'off'); } catch { /* storage blocked */ }
+    });
+  })();
+</script>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#start"><img src="assets/icon-108.webp" alt="" width="36" height="36">Pettotec</a>
+  <nav class="nav" aria-label="Sections"><a href="#features">Features</a><a href="#safety">Privacy</a><a href="#price">Pricing</a><a href="#faq">Questions</a></nav>
+  <a class="lang" href="ru/" hreflang="ru" lang="ru">Русский</a>
+  <a class="btn" href="#download">Download</a>
+  <details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
+    <nav aria-label="Menu"><a href="#features">Features</a><a href="#safety">Privacy</a><a href="#price">Pricing</a><a href="#faq">Questions</a><a class="other" href="ru/" hreflang="ru" lang="ru">Русский</a></nav></details>
+</div></header>
 <main>
-  <div class="wrap grid">
-    <div>
-      <div class="title">
-        <img src="assets/icon-192.png" alt="" width="72" height="72">
-        <div>
-          <h1>Pettotec</h1>
-          <p class="kicker">Pet care app for Android</p>
-        </div>
-      </div>
-
-      <p class="lead">Medical record, feeding and medication reminders for your pets — all on your phone.</p>
-
-      <div class="stores">
-        <!-- Official RuStore badge (rustore.ru/help/icons), link with RuStore's own click labels. -->
-        <a class="store-badge" href="https://www.rustore.ru/catalog/app/com.pettotec.app?utm_source=available_in_rustore&amp;utm_medium=com.pettotec.app&amp;rsm=1&amp;mt_link_id=iios36&amp;mt_sub1=com.pettotec.app">
-          <picture>
-            <source srcset="assets/rustore-logo-color-light.svg" media="(prefers-color-scheme: dark)">
-            <img src="assets/rustore-logo-color-dark.svg" alt="Get it on RuStore" width="155" height="56">
-          </picture>
-        </a>
-        <!-- Google Play and App Store: remove `hidden` and set the link when the app goes live there. -->
-        <a class="store" href="#" hidden>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
-          <span><small>Get it on</small><b>Google Play</b></span>
-        </a>
-        <a class="store" href="#" hidden>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
-          <span><small>Download on the</small><b>App Store</b></span>
-        </a>
-      </div>
-
-      <ul class="chips" aria-label="What you get">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Free</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No account</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No ads</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Works offline</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Data stays on your phone</li>
-      </ul>
-
-      <ul class="features">
-        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 8v6M9 11h6"/></svg></span>
-          <div><h2>Medical record</h2><p>Vaccinations, weight, allergies, vet visits and due dates</p></div></li>
-        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-2 2-2 6 0 8v10"/></svg></span>
-          <div><h2>Food &amp; medicine</h2><p>Schedules and one-tap marking</p></div></li>
-        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
-          <div><h2>Calendar &amp; reminders</h2><p>All pets, all events, notified on time</p></div></li>
-        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1.8 2 5.2 2 7 0M9 9.5h.01M15 9.5h.01"/></svg></span>
-          <div><h2>Wellbeing</h2><p>Appetite, drinking, energy, symptoms and history by month</p></div></li>
-        <li class="wide"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg></span>
-          <div><h2>PDF for your vet</h2><p>The whole medical record in one file: made on your phone, sent only by you</p></div></li>
-      </ul>
-    </div>
-
-    <div class="stage">
-      <figure class="phone">
-        <picture>
-          <source srcset="assets/screens/pets-dark.png" media="(prefers-color-scheme: dark)">
-          <img class="on" src="assets/screens/pets-light.png" alt="Pet list screen with today's tasks (in Russian)" width="720" height="1418">
-        </picture>
-        <picture>
-          <source srcset="assets/screens/overview-dark.png" media="(prefers-color-scheme: dark)">
-          <img src="assets/screens/overview-light.png" alt="Pet overview screen of the app (in Russian)" width="720" height="1418" loading="lazy">
-        </picture>
-        <picture>
-          <source srcset="assets/screens/medcard-dark.png" media="(prefers-color-scheme: dark)">
-          <img src="assets/screens/medcard-light.png" alt="Medical record screen with allergies, wellbeing, vaccinations and weight (in Russian)" width="720" height="1418" loading="lazy">
-        </picture>
-      </figure>
-      <div class="tabs" role="tablist" aria-label="App screens">
-        <button type="button" role="tab" aria-selected="true">Pets</button>
-        <button type="button" role="tab" aria-selected="false">Overview</button>
-        <button type="button" role="tab" aria-selected="false">Medical record</button>
-      </div>
-    </div>
+<section class="hero" id="start"><div class="wrap">
+  <h1>All your pet care, right on your&nbsp;phone</h1><p class="lead">Pettotec: medical records, feeding and&nbsp;reminders.</p><div class="get">
+  <!-- Official RuStore badge and link (utm_source, rsm, mt_link_id must not change) plus our utm_campaign. -->
+  <a class="badge" href="https://www.rustore.ru/catalog/app/com.pettotec.app?utm_source=available_in_rustore&amp;utm_medium=com.pettotec.app&amp;rsm=1&amp;mt_link_id=iios36&amp;mt_sub1=com.pettotec.app&amp;utm_campaign=site"><picture><source srcset="assets/rustore-logo-color-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/rustore-logo-color-light.svg" alt="Get it on RuStore" width="155" height="56"></picture></a>
+  <p class="note">Android 7 or later, from the RuStore app store</p>
+</div>
+  <ul class="promises"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Free</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>No account</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>No ads</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Works offline</li></ul>
+  <div class="stage">
+    <figure class="phone"><picture><source srcset="assets/screens/en/medcard-dark-816.webp 816w, assets/screens/en/medcard-dark-1080.webp 1080w" sizes="(max-width: 600px) 232px, 272px" media="(prefers-color-scheme: dark)"><img src="assets/screens/en/medcard-light-816.webp" srcset="assets/screens/en/medcard-light-816.webp 816w, assets/screens/en/medcard-light-1080.webp 1080w" sizes="(max-width: 600px) 232px, 272px" alt="Medical record: allergy, wellbeing, vaccinations and weight" width="816" height="1607" loading="lazy"></picture></figure>
+    <figure class="phone"><picture><source srcset="assets/screens/en/pets-dark-816.webp 816w, assets/screens/en/pets-dark-1080.webp 1080w" sizes="(max-width: 600px) 232px, 272px" media="(prefers-color-scheme: dark)"><img src="assets/screens/en/pets-light-816.webp" srcset="assets/screens/en/pets-light-816.webp 816w, assets/screens/en/pets-light-1080.webp 1080w" sizes="(max-width: 600px) 232px, 272px" alt="List of pets: what to do today and what is overdue" width="816" height="1607" fetchpriority="high"></picture></figure>
+    <figure class="phone"><picture><source srcset="assets/screens/en/calendar-dark-816.webp 816w, assets/screens/en/calendar-dark-1080.webp 1080w" sizes="(max-width: 600px) 232px, 272px" media="(prefers-color-scheme: dark)"><img src="assets/screens/en/calendar-light-816.webp" srcset="assets/screens/en/calendar-light-816.webp 816w, assets/screens/en/calendar-light-1080.webp 1080w" sizes="(max-width: 600px) 232px, 272px" alt="Things to do for the pets today and this month" width="816" height="1607" loading="lazy"></picture></figure>
   </div>
+</div></section>
+<section class="sec" id="features"><div class="wrap">
+  <h2 class="head">It remembers what’s easy to forget</h2>
+  <div class="tiles">
+    <div class="tile t3"><div class="txt"><h3>Records with due dates</h3><p>Vaccinations, weight, allergies, vet visits. Log a vaccination and its plan closes itself.</p></div><ul class="rows"><li><div><b>Rabies</b><span>until December 22</span></div><em class="soon">in 5 days</em></li>
+      <li><div><b>Combined vaccine</b><span>until February 20</span></div><em>valid</em></li>
+      <li><div><b>Weight</b><span>28.4 kg</span></div><em>+0.3 kg</em></li>
+      <li><div><b>Microchip</b><span>643094100006745</span></div><em>barcode</em></li></ul></div>
+    <div class="tile t3"><div class="txt"><h3>Who’s been fed?</h3><p>Food and medicine on schedule, marked with one tap.</p></div><ul class="slots"><li><time>08:00</time><b>Breakfast</b><svg class="mark on" viewBox="0 0 24 24" role="img" aria-label="Done"><circle cx="12" cy="12" r="11"></circle><path d="M7 12.5l3.5 3.5 6.5-7.5"></path></svg></li>
+      <li><time>18:00</time><b>Pill</b><svg class="mark" viewBox="0 0 24 24" role="img" aria-label="Coming up"><circle cx="12" cy="12" r="10"></circle></svg></li>
+      <li><time>20:00</time><b>Dinner</b><svg class="mark" viewBox="0 0 24 24" role="img" aria-label="Coming up"><circle cx="12" cy="12" r="10"></circle></svg></li></ul></div>
+    <div class="tile t4 pdf pink"><div class="txt"><h3>PDF for your vet</h3><p>The medical record in one file: show it at the visit or send it.</p></div><div class="cut sheet"><img src="assets/screens/en/pdf-page-1080.webp" alt="A page of the PDF medical record: allergies, medicine, weight, vaccinations" width="1080" height="1522" loading="lazy"></div></div>
+    <div class="tile t2"><div class="txt"><h3>One calendar</h3><p>Everything for all your pets. Reminders work offline too.</p></div><div class="month" role="img" aria-label="December: days with events are marked with dots"><span class="wd">Mo</span><span class="wd">Tu</span><span class="wd">We</span><span class="wd">Th</span><span class="wd">Fr</span><span class="wd">Sa</span><span class="wd">Su</span><span></span><span>1<i></i></span><span>2<i></i></span><span>3<i><u class="a"></u></i></span><span>4<i></i></span><span>5<i></i></span><span>6<i></i></span><span>7<i><u class="a"></u><u class="b"></u></i></span><span>8<i></i></span><span>9<i></i></span><span>10<i><u class="b"></u></i></span><span>11<i></i></span><span>12<i></i></span><span>13<i><u class="a"></u></i></span><span>14<i></i></span><span>15<i><u class="a"></u></i></span><span>16<i></i></span><span class="today">17<i><u class="b"></u></i></span><span>18<i></i></span><span>19<i></i></span><span>20<i></i></span><span>21<i></i></span><span>22<i><u class="c"></u></i></span><span>23<i></i></span><span>24<i></i></span><span>25<i></i></span><span>26<i></i></span><span>27<i></i></span><span>28<i><u class="a"></u></i></span><span>29<i></i></span><span>30<i></i></span><span>31<i></i></span></div></div>
+  </div></div></section>
+<section class="safe sec" id="safety"><div class="wrap"><h2>Your data stays with you</h2>
+  <div class="in"><div><h3>On your phone</h3><p>Records, photos and documents are stored with you. We can’t see them.</p></div><div><h3>No account, no tracking</h3><p>We don’t ask for your email or phone number, and we show no ads.</p></div><div><h3>The backup is your file</h3><p>Keep it anywhere you like. New phone? Open the file and everything is back.</p></div></div></div></section>
+<section class="price sec" id="price"><div class="wrap">
+  <h2>One price for all your pets</h2><p class="under">No ads, no subscription, no account</p>
+  <div class="card">
+    <p class="sum">$0</p><p class="per">per month<span>One cat or a whole pack, the price is the&nbsp;same</span></p>
+    <ul class="ticks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Medical record and due dates</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>PDF record for your vet</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Food and medicine schedules</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Offline reminders</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>One calendar for all pets</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Diary and wellbeing</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Photos and documents</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Backup to a file</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Grooming and vet visits</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><span>Three palettes and a dark theme</span></li></ul>
+  </div>
+</div></section>
+<section class="sec" id="faq"><div class="wrap cols"><h2>Questions</h2><div class="faq"><details open>
+  <summary>What’s the catch?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>There isn’t one. We show no ads and collect no data: your records stay on your phone.</p></details>
+  <details>
+  <summary>Will it become paid?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>Everything in the app is free today. If paid features appear, we’ll tell you in advance.</p></details>
+  <details>
+  <summary>What if I lose my phone?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>Restore everything from your backup: install Pettotec on the new phone and open the file. You can save a backup in Settings and keep it anywhere you like.</p></details>
+  <details>
+  <summary>Does it work offline?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>Yes. In the country, on the road or in a clinic with no signal, everything opens and reminders arrive.</p></details>
+  <details>
+  <summary>Does Pettotec replace a pet passport?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>No, you still need the paper one. But the microchip number with its barcode, vaccination dates and a PDF record for the vet are always on your phone.</p></details>
+  <details>
+  <summary>Is there an iPhone version?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>Android only for now.</p></details>
+  <details>
+  <summary>What is RuStore?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path class="v" d="M12 5v14"></path></svg></summary>
+  <p>A Russian app store for Android. The app itself is in English and Russian.</p></details></div></div></section>
+<div class="last"><section class="sec" id="download"><div class="wrap dl">
+  <div><h2>Start with one&nbsp;pet</h2><p class="muted">No sign-up: install the app and add your first record.</p><div class="get">
+  <a class="badge" href="https://www.rustore.ru/catalog/app/com.pettotec.app?utm_source=available_in_rustore&amp;utm_medium=com.pettotec.app&amp;rsm=1&amp;mt_link_id=iios36&amp;mt_sub1=com.pettotec.app&amp;utm_campaign=site"><picture><source srcset="assets/rustore-logo-color-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/rustore-logo-color-light.svg" alt="Get it on RuStore" width="155" height="56"></picture></a>
+  <p class="note">Android 7 or later, from the RuStore app store</p>
+</div><p class="news">News about updates: <a href="https://t.me/pettotec">Telegram (in&nbsp;Russian)</a></p></div>
+  <div class="qr"><img src="assets/qr-rustore.svg" alt="QR code: Pettotec on RuStore" width="168" height="168" loading="lazy"><span>Point your phone<br>camera here</span></div>
+</div></section></div>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <nav aria-label="Documents">
-      <a href="privacy-en">Privacy Policy</a>
-      <a href="terms-en">Terms of Use</a>
-    </nav>
-    <div><a href="mailto:support@pettotec.com">support@pettotec.com</a> · © 2026 Pettotec</div>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap">
+  <nav aria-label="Documents"><a href="privacy-en">Privacy Policy</a><a href="terms-en">Terms of Use</a></nav>
+  <nav aria-label="Contact"><a href="mailto:support@pettotec.com">support@pettotec.com</a><a href="https://t.me/pettotec">Telegram</a></nav>
+</div></footer>
 </body>
 </html>

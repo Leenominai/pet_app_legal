@@ -12,10 +12,10 @@ exclude:
 
 defaults:
   - scope: { path: "privacy.md" }
-    values: { layout: document, lang: ru, home: "ru/", other: "privacy-en", other_label: "English", other_lang: en }
+    values: { layout: document, lang: ru, home: "ru/", other: "privacy-en", other_label: "English", other_lang: en, description: "Какие данные хранит Петтотека: всё остаётся на вашем телефоне, разработчик их не получает." }
   - scope: { path: "terms.md" }
-    values: { layout: document, lang: ru, home: "ru/", other: "terms-en", other_label: "English", other_lang: en }
+    values: { layout: document, lang: ru, home: "ru/", other: "terms-en", other_label: "English", other_lang: en, description: "Условия использования приложения Петтотека для владельцев питомцев." }
   - scope: { path: "privacy-en.md" }
-    values: { layout: document, lang: en, home: "", other: "privacy", other_label: "Русский", other_lang: ru }
+    values: { layout: document, lang: en, home: "", other: "privacy", other_label: "Русский", other_lang: ru, description: "What data Pettotec keeps: everything stays on your phone, the developer does not receive it." }
   - scope: { path: "terms-en.md" }
-    values: { layout: document, lang: en, home: "", other: "terms", other_label: "Русский", other_lang: ru }
+    values: { layout: document, lang: en, home: "", other: "terms", other_label: "Русский", other_lang: ru, description: "Terms of use of Pettotec, an app for pet owners." }
